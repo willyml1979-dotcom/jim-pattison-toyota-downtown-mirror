@@ -1,7 +1,7 @@
 {
   "dealership": "Jim Pattison Toyota Downtown",
-  "generated_at": "2026-11-18T13:56:26",
-  "vehicle_count": 74,
+  "generated_at": "2026-12-09T18:16:04",
+  "vehicle_count": 88,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -213,17 +213,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota 4Runner ",
-      "vin": "JTEVA5BRXT5173037",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/37af85fd8f40.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "4Runner",
-      "condition": "new",
-      "price": 62995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Toyota bZ Woodland AWD",
       "vin": "JTMBGAHB8TY611724",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/d519c7ef4515.html",
@@ -290,47 +279,36 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Camry ",
-      "vin": "4T1DBADK3TU073224",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/19ecb784076d.html",
+      "name": "2026 Toyota Camry XSE",
+      "vin": "4T1DBADK4TU568600",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/e4ec4aed631d.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Camry",
       "condition": "new",
-      "price": 41722.0,
+      "price": 48782.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Corolla Cross L",
-      "vin": "7MUAAAAG0TV228106",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/d66a6b2f83cd.html",
+      "name": "2026 Toyota Corolla Hatchback ",
+      "vin": "JTNK4MBE1V3279795",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/604567260199.html",
       "year": 2026,
       "make": "Toyota",
-      "model": "Corolla Cross",
+      "model": "Corolla Hatchback",
       "condition": "new",
-      "price": 32028.0,
+      "price": 31800.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Corolla Sedan SE CVT",
+      "name": "2026 Toyota Corolla SE CVT",
       "vin": "5YFB4MBE4TP296325",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/b67388e3b8c0.html",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/b7895c1470fd.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Corolla",
       "condition": "new",
       "price": 30262.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Corolla Sedan LE CVT",
-      "vin": "5YFB4MDE7TP505411",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/c75aa1bd2424.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Corolla",
-      "condition": "new",
-      "price": 28702.0,
       "price_currency": "CAD"
     },
     {
@@ -378,6 +356,28 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2026 Toyota Highlander Hybrid Limited",
+      "vin": "5TDEBRCH9TS737687",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/78bfff3e8bc1.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Highlander Hybrid",
+      "condition": "new",
+      "price": 65109.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Highlander Hybrid Limited",
+      "vin": "5TDEBRCH9TS737432",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/8409c0d48722.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Highlander Hybrid",
+      "condition": "new",
+      "price": 65108.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2026 Toyota Highlander Limited AWD",
       "vin": "5TDKDRBH7TS615439",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/4596e0d25c56.html",
@@ -400,7 +400,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Highlander ",
+      "name": "2026 Toyota Highlander Limited",
       "vin": "5TDKDRBH0TS615248",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/f5bb1e7adc66.html",
       "year": 2026,
@@ -413,12 +413,45 @@
     {
       "name": "2026 Toyota RAV4 Plug-in Hybrid GR Sport",
       "vin": "JTM7ERAVXTD035320",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/3c39bdb2fafc.html",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/3e7f16365dc4.html",
       "year": 2026,
       "make": "Toyota",
       "model": "RAV4 Plug-In Hybrid",
       "condition": "new",
-      "price": 60973.0,
+      "price": 63973.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota RAV4 Plug-in Hybrid XSE",
+      "vin": "JTM7ERAV4TD040349",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/e703463b4d4e.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "RAV4 Plug-In Hybrid",
+      "condition": "new",
+      "price": 62577.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota RAV4 Plug-in Hybrid XSE",
+      "vin": "JTM7ERAV0TJ054377",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/785d2bff8110.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "RAV4 Plug-In Hybrid",
+      "condition": "new",
+      "price": 59072.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota RAV4 XSE",
+      "vin": "2T36CRAV9TW123974",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/1cba29db65b4.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "new",
+      "price": 54128.0,
       "price_currency": "CAD"
     },
     {
@@ -433,40 +466,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Sienna ",
-      "vin": "5TDGSKFC6TS283768",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/80d7a209cb0c.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Sienna",
-      "condition": "new",
-      "price": 78640.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Sienna ",
-      "vin": "5TDGRKEC1TS347504",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/8c9092ade1ac.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Sienna",
-      "condition": "new",
-      "price": 54983.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Sienna ",
-      "vin": "5TDGSKFC0TS291915",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/e1ba3c124958.html",
-      "year": 2026,
-      "make": "Toyota",
-      "model": "Sienna",
-      "condition": "new",
-      "price": 60283.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Toyota Sienna ",
+      "name": "2026 Toyota Sienna XSE",
       "vin": "5TDGSKFC1TS292202",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/c57ad9b1671c.html",
       "year": 2026,
@@ -477,7 +477,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Sienna ",
+      "name": "2026 Toyota Sienna LE",
       "vin": "5TDGRKEC6TS343111",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/ba51fb67f675.html",
       "year": 2026,
@@ -488,7 +488,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Sienna ",
+      "name": "2026 Toyota Sienna LE",
       "vin": "5TDGSKFC1TS291941",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/2d63ef3508d4.html",
       "year": 2026,
@@ -510,14 +510,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Sienna ",
+      "name": "2026 Toyota Sienna XLE",
       "vin": "5TDGRKEC4TS350817",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/63e9faf504bf.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Sienna",
       "condition": "new",
-      "price": 55332.0,
+      "price": 55333.0,
       "price_currency": "CAD"
     },
     {
@@ -532,14 +532,91 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Tacoma Double Cab 4x4 Double Cab Auto SB Hybrid",
-      "vin": "3TYLC5LN8TT074815",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/fdf400af9023.html",
+      "name": "2026 Toyota Sienna Limited",
+      "vin": "5TDGSKFC4TS301684",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/1e3c0628b5e4.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 70428.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Sienna XSE",
+      "vin": "5TDGSKFC8TS301641",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/b0dda6380527.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 61508.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Sienna XSE",
+      "vin": "5TDGSKFC8TS304524",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/fc7dd9f92a04.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 60283.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Sienna LE",
+      "vin": "5TDGRKEC4TS355077",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/e2c5a38aab56.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 53093.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Sienna XSE",
+      "vin": "5TDGRKECXTS355052",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/8f93c8aa4f9a.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 58143.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Sienna XSE",
+      "vin": "5TDGSKFC3TS291911",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/06f89b969126.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 65154.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Sienna XSE",
+      "vin": "5TDGRKEC9TS355043",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/c76569cf26e6.html",
+      "year": 2026,
+      "make": "Toyota",
+      "model": "Sienna",
+      "condition": "new",
+      "price": 58143.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Toyota Tacoma Double Cab 4x4 Double Cab Auto",
+      "vin": "3TYLB5JN1TT149246",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/331ff325e796.html",
       "year": 2026,
       "make": "Toyota",
       "model": "Tacoma",
       "condition": "new",
-      "price": 67988.0,
+      "price": 59642.0,
       "price_currency": "CAD"
     },
     {
@@ -554,14 +631,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Toyota Tacoma 4x4 Double Cab Auto",
-      "vin": "3TYLB5JN1TT149246",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/75c215dab8bb.html",
+      "name": "2026 Toyota Tacoma Double Cab ",
+      "vin": "3TYLB5JN6TT153342",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/dd7081551565.html",
       "year": 2026,
       "make": "Toyota",
-      "model": "Tacoma",
+      "model": "Tacoma Double Cab",
       "condition": "new",
-      "price": 59642.0,
+      "price": 59227.0,
       "price_currency": "CAD"
     },
     {
@@ -598,14 +675,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota bZ XLE FWD",
-      "vin": "JTMAFAEB0VA014467",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/edceb1819273.html",
+      "name": "2027 Toyota 4Runner ",
+      "vin": "JTEVA5BR6V5187763",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/5309ebbf879e.html",
       "year": 2027,
       "make": "Toyota",
-      "model": "bZ",
+      "model": "4Runner",
       "condition": "new",
-      "price": 49006.0,
+      "price": 69170.0,
       "price_currency": "CAD"
     },
     {
@@ -628,17 +705,6 @@
       "model": "bZ",
       "condition": "new",
       "price": 49006.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Toyota bZ XLE FWD",
-      "vin": "JTMAFAEB2VA015393",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/9456e6126f44.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "bZ",
-      "condition": "new",
-      "price": 49008.0,
       "price_currency": "CAD"
     },
     {
@@ -675,7 +741,7 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota C-HR ",
+      "name": "2027 Toyota C-HR SE",
       "vin": "JTMABABD9VJ036873",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/3cd10d7d3210.html",
       "year": 2027,
@@ -686,17 +752,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Toyota C-HR ",
-      "vin": "JTMAAAAD8VJ033550",
-      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/98003658d4e6.html",
-      "year": 2027,
-      "make": "Toyota",
-      "model": "C-HR",
-      "condition": "new",
-      "price": 58016.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Toyota C-HR XSE",
       "vin": "JTMAAAADXVJ034585",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/cd6793726b19.html",
@@ -704,7 +759,7 @@
       "make": "Toyota",
       "model": "C-HR",
       "condition": "new",
-      "price": 57622.0,
+      "price": 57621.0,
       "price_currency": "CAD"
     },
     {
@@ -716,6 +771,50 @@
       "model": "C-HR",
       "condition": "new",
       "price": 47567.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR XSE",
+      "vin": "JTMAAAAD8VJ035668",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/9f35fd6f2b69.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 57066.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR XSE",
+      "vin": "JTMAAAAD6VJ035989",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/d5b8d3d79449.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 57066.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR SE",
+      "vin": "JTMABABD0VJ041220",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/432afa4e6265.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 47916.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota C-HR XSE",
+      "vin": "JTMAAAAD2VJ035360",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/f18602736ec4.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "C-HR",
+      "condition": "new",
+      "price": 57416.0,
       "price_currency": "CAD"
     },
     {
@@ -738,6 +837,28 @@
       "model": "Corolla Hatchback",
       "condition": "new",
       "price": 35249.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Land Cruiser ",
+      "vin": "JTEABFAJ9VK086571",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/95c8d075f5b4.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "condition": "new",
+      "price": 89898.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Land Cruiser ",
+      "vin": "JTEABFAJXVK088121",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/d18246b64da0.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "condition": "new",
+      "price": 89508.0,
       "price_currency": "CAD"
     },
     {
@@ -781,7 +902,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "new",
-      "price": 44031.0,
+      "price": 44032.0,
       "price_currency": "CAD"
     },
     {
@@ -792,7 +913,7 @@
       "make": "Toyota",
       "model": "Prius Prime",
       "condition": "new",
-      "price": 43681.0,
+      "price": 43682.0,
       "price_currency": "CAD"
     },
     {
@@ -804,6 +925,39 @@
       "model": "Prius Prime",
       "condition": "new",
       "price": 48361.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-In Hybrid XSE Premium",
+      "vin": "JTDACACUXV3090232",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/c7c26a3c9af8.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new",
+      "price": 52112.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-In Hybrid XSE Premium",
+      "vin": "JTDACACUXV3089906",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/7522bb3e4ea2.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new",
+      "price": 51762.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Toyota Prius Plug-In Hybrid SE",
+      "vin": "JTDACACU2V3090841",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/new/bfe86b6e63ce.html",
+      "year": 2027,
+      "make": "Toyota",
+      "model": "Prius Prime",
+      "condition": "new",
+      "price": 43682.0,
       "price_currency": "CAD"
     },
     {
