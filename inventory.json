@@ -1,7 +1,7 @@
 {
   "dealership": "Jim Pattison Toyota Downtown",
-  "generated_at": "2026-12-10T21:25:42",
-  "vehicle_count": 86,
+  "generated_at": "2026-12-10T23:25:49",
+  "vehicle_count": 90,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -14,6 +14,17 @@
       "model": "RX",
       "condition": "used",
       "price": 26998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Toyota Yaris Hatchback 5-Door LE | Ultra Low Kilometers | Toyota Reliability",
+      "vin": "VNKKTUD36HA082499",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/used/c5d412a800e0.html",
+      "year": 2017,
+      "make": "Toyota",
+      "model": "Yaris Hatchback 5-Door LE",
+      "condition": "used",
+      "price": 18998.0,
       "price_currency": "CAD"
     },
     {
@@ -94,6 +105,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2023 Toyota Corolla Hatchback SE Plus | One Owner | All Weather Tires | Toyota Certified Used Vehicle Rates",
+      "vin": "JTNK4MBE8P3191801",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/used/78f0ff52129b.html",
+      "year": 2023,
+      "make": "Toyota",
+      "model": "Corolla",
+      "condition": "used",
+      "price": 24998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2023 Toyota RAV4 Hybrid Limited AWD | Very Low Kilometers | Two Sets of Tires | Toyota Certified Used Vehicle Rates",
       "vin": "2T3DWRFV0PW177340",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/used/1aabc638b578.html",
@@ -105,6 +127,17 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2024 Jaguar F-Pace R-Dynamic S P250 | One Owner | Wireless Apple Carplay and Android Auto",
+      "vin": "SADCT2EX3RA725321",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/used/9ce27a861572.html",
+      "year": 2024,
+      "make": "Jaguar",
+      "model": "F-Pace R-Dynamic S P250",
+      "condition": "used",
+      "price": 42998.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2024 Toyota Grand Highlander Hybrid Max Platinum | No Accidents | Fully Loaded | Toyota Certified Used Vehicle Rates",
       "vin": "5TDADAB50RS007659",
       "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/used/674075ccfd3d.html",
@@ -113,6 +146,17 @@
       "model": "Grand Highlander Hybrid",
       "condition": "used",
       "price": 68998.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Toyota RAV4 Prime XSE AWD | No Accidents | Great Condition | Toyota Certified Used Vehicle Rates",
+      "vin": "JTMGB3FV9RD201785",
+      "url": "https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/used/dfe68477f844.html",
+      "year": 2024,
+      "make": "Toyota",
+      "model": "RAV4",
+      "condition": "used",
+      "price": 42998.0,
       "price_currency": "CAD"
     },
     {

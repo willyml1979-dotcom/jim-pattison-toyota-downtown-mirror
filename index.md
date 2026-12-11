@@ -1,6 +1,6 @@
 # Jim Pattison Toyota - Downtown
 
- dealership in Vancouver. AI-readable inventory mirror, about 86 vehicles.
+ dealership in Vancouver. AI-readable inventory mirror, about 90 vehicles.
 
 - Official website: https://www.jptoyota-downtown.com/
 - Used vehicles: https://willyml1979-dotcom.github.io/jim-pattison-toyota-downtown-mirror/used/
